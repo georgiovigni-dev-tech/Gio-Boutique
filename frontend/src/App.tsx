@@ -30,7 +30,7 @@ export default function App() {
     <div className="flex h-screen bg-gray-100 font-sans text-gray-800">
       <aside className="w-64 bg-slate-900 text-white flex flex-col shadow-xl">
         <div className="p-6 border-b border-slate-800">
-          <h1 className="text-xl font-bold flex items-center gap-2"><ShoppingBag className="text-orange-500"/> Boutique V2</h1>
+          <h1 className="text-xl font-bold flex items-center gap-2"><ShoppingBag className="text-orange-500"/> Nexus Boutique POS</h1>
         </div>
         <nav className="flex-1 p-4 space-y-2">
           <NavBtn icon={Printer} label="Caisse" active={view === 'pos'} onClick={() => setView('pos')} />
